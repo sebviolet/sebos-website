@@ -19,8 +19,8 @@ trap cleanup EXIT SIGINT SIGTERM
 main() {
   DART_SASS_VERSION=1.108.2
   GO_VERSION=1.27.4
-  HUGO_VERSION=0.170.1
-  NODE_VERSION=26.13.1
+  HUGO_VERSION=0.171.0
+  NODE_VERSION=26.14.0
 
   export TZ=Europe/Paris
   export HUGO_CACHEDIR="${PWD}/.cache/hugo"

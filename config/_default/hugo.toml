@@ -4,6 +4,11 @@ defaultContentLanguage = 'fr'
 disableHugoGeneratorInject = true
 enableRobotsTXT = true
 
+[build.cleanDestinationDir]
+  enable = true
+  keepDirs = [".git"]
+  keepFiles = [".nojekyll"]
+
 [languages]
   [languages.fr]
     locale = 'fr-FR'
@@ -20,11 +25,11 @@ enableRobotsTXT = true
 
 [imaging]
   [imaging.jpeg]
-    quality = 80
+    quality = 90
   [imaging.webp]
-    quality = 80
+    quality = 90
   [imaging.avif]
-    quality = 80
+    quality = 90
 
 [caches]
   [caches.images]
