@@ -22,8 +22,8 @@ Tu joues souvent à des jeux vidéo, mais sais-tu que tu peux fabriquer le tien 
 ## Étape 1 : Choisis ton vaisseau et le décor
 
 1. Supprime le chat Scratch par défaut en cliquant sur la petite poubelle de son icône.
-2. Clique sur **Choisir un arrière-plan** (en bas à droite) et sélectionne *Stars* ou *Nebula*.
-3. Clique sur **Choisir un sprite** et prends *Rocketship* (la fusée). Réduis sa taille à `50` pour qu'elle puisse slalomer facilement.
+2. Clique sur **Choisir un arrière-plan** (en bas à droite) et sélectionne _Stars_ ou _Nebula_.
+3. Clique sur **Choisir un sprite** et prends _Rocketship_ (la fusée). Réduis sa taille à `50` pour qu'elle puisse slalomer facilement.
 
 ## Étape 2 : Piloter la fusée au clavier
 
@@ -37,8 +37,8 @@ Ajoute ces blocs dans l'onglet **Code** de ta fusée pour la déplacer à gauche
 
 ## Étape 3 : Faire tomber les météorites
 
-1. Ajoute un deuxième sprite : *Rocks* (un astéroïde).
-2. Crée une variable appelée **Score** dans la catégorie *Variables*.
+1. Ajoute un deuxième sprite : _Rocks_ (un astéroïde).
+2. Crée une variable appelée **Score** dans la catégorie _Variables_.
 3. Programme l'astéroïde pour qu'il tombe du haut de l'écran :
    - **Quand le drapeau vert est cliqué** :
      - Mettre `Score` à `0`

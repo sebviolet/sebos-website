@@ -1,31 +1,31 @@
 {{ define "main" }}
 <div class="list-container">
-  <header class="page-header">
-    <h1>{{ .Title }}</h1>
-    {{ with .Description }}<p class="page-description">{{ . }}</p>{{ end }}
-  </header>
+    <header class="page-header">
+        <h1>{{ .Title }}</h1>
+        {{ with .Description }}
+        <p class="page-description">{{ . }}</p>
+        {{ end }}
+    </header>
 
-  {{ if .Sections }}
-  <section class="subsections" style="margin-bottom: 2.5rem;">
-    <h2 class="section-title">Univers &amp; Thématiques</h2>
-    <div class="universe-pills">
-      {{ range .Sections }}
-      <a href="{{ .RelPermalink }}" class="universe-pill">
-        <strong>{{ .Title }}</strong>
-        <span>{{ len .RegularPages }} article{{ if gt (len .RegularPages) 1 }}s{{ end }}</span>
-      </a>
-      {{ end }}
-    </div>
-  </section>
-  {{ end }}
-
-  <div class="post-grid">
-    {{ $paginator := .Paginate .RegularPagesRecursive 9 }}
-    {{ range $paginator.Pages }}
-      {{ partial "post-card.html" . }}
+    {{ if .Sections }}
+    <section class="subsections" style="margin-bottom: 2.5rem">
+        <h2 class="section-title">Univers &amp; Thématiques</h2>
+        <div class="universe-pills">
+            {{ range .Sections }}
+            <a href="{{ .RelPermalink }}" class="universe-pill">
+                <strong>{{ .Title }}</strong>
+                <span>{{ len .RegularPages }} article{{ if gt (len .RegularPages) 1 }}s{{ end }}</span
+                >
+            </a>
+            {{ end }}
+        </div>
+    </section>
     {{ end }}
-  </div>
 
-  {{ partial "pagination.html" . }}
+    <div class="post-grid">
+        {{ $paginator := .Paginate .RegularPagesRecursive 9 }} {{ range $paginator.Pages }} {{ partial "post-card.html" . }} {{ end }}
+    </div>
+
+    {{ partial "pagination.html" . }}
 </div>
 {{ end }}

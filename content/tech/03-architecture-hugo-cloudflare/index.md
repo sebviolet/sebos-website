@@ -23,13 +23,13 @@ Plutôt que d'importer un thème complexe de plusieurs milliers de lignes, le si
 
 - **Zéro dépendance** : aucun sous-module Git ni thème tiers qui casse lors d'une montée de version de Hugo.
 - **Performance maximale** : le CSS est minifié et doté d'une empreinte (`fingerprint`) au moment du build, sans aucun framework JavaScript côté client.
-- **Double identité visuelle** : la page d'accueil sépare clairement l'espace *Famille & Passions* (écrit par les enfants) et le *Blog Technique*.
+- **Double identité visuelle** : la page d'accueil sépare clairement l'espace _Famille & Passions_ (écrit par les enfants) et le _Blog Technique_.
 
 ## 2. Organisation en Page Bundles et images WebP
 
 Chaque article est structuré sous forme de **Hugo Page Bundle** : un dossier dédié contenant le fichier `index.md` et ses ressources locales (`cover.webp`, captures d'écran).
 
-Un *Markdown Render Hook* (`layouts/_default/_markup/render-image.html`) intercepte chaque image et appelle le partial `responsive-image.html` pour générer automatiquement plusieurs résolutions WebP (`480w` et `800w`) avec `fetchpriority="high"`.
+Un _Markdown Render Hook_ (`layouts/_default/_markup/render-image.html`) intercepte chaque image et appelle le partial `responsive-image.html` pour générer automatiquement plusieurs résolutions WebP (`480w` et `800w`) avec `fetchpriority="high"`.
 
 ## 3. Déploiement continu sur Cloudflare Workers
 

@@ -12,7 +12,7 @@ aliases:
   - /family/univers-zelda/03-defis-exploration-hyrule/
 ---
 
-Avoir terminé la quête principale de *Zelda* ne veut pas dire que l'aventure est finie ! Hyrule regorge de recoins secrets et de mécaniques de jeu qui permettent d'inventer ses propres règles. Voici 5 défis à tester lors de ta prochaine session.
+Avoir terminé la quête principale de _Zelda_ ne veut pas dire que l'aventure est finie ! Hyrule regorge de recoins secrets et de mécaniques de jeu qui permettent d'inventer ses propres règles. Voici 5 défis à tester lors de ta prochaine session.
 
 ## 1. Le défi « Zéro téléportation »
 
@@ -22,11 +22,11 @@ Oublie la carte et les sanctuaires pour voyager instantanément d'un bout à l'a
 
 Au lieu de cuisiner toujours les mêmes brochettes, essaie de débloquer un maximum de recettes différentes dans ton livre de cuisine :
 
-* Gâteaux aux fruits et crêpes sucrées
-* Risottos aux champignons ou aux crabes
-* Ragoûts épicés pour résister au froid des montagnes
+- Gâteaux aux fruits et crêpes sucrées
+- Risottos aux champignons ou aux crabes
+- Ragoûts épicés pour résister au froid des montagnes
 
-*Astuce :* Cuisine pendant une **Lune de Sang** (entre 23h30 et minuit dans le jeu) pour obtenir un bonus garanti sur chaque plat !
+_Astuce :_ Cuisine pendant une **Lune de Sang** (entre 23h30 et minuit dans le jeu) pour obtenir un bonus garanti sur chaque plat !
 
 ## 3. L'ingénieur des airs
 

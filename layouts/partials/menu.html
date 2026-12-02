@@ -2,8 +2,6 @@
   {{ $currentPage := . }}
   {{ range .Site.Menus.main }}
     {{ $isActive := or ($currentPage.IsMenuCurrent "main" .) ($currentPage.HasMenuCurrent "main" .) }}
-    <a class="nav-link {{ if $isActive }}active{{ end }}" href="{{ .URL | relURL }}">
-      {{ .Name }}
-    </a>
+    <a class="nav-link {{ if $isActive }}active{{ end }}" href="{{ .URL | relURL }}">{{ .Name }}</a>
   {{ end }}
 </nav>

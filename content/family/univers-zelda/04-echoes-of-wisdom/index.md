@@ -12,7 +12,7 @@ aliases:
   - /family/univers-zelda/04-echoes-of-wisdom/
 ---
 
-Pour la première fois dans la série principale, c'est **la princesse Zelda** qui part sauver Link et le royaume d'Hyrule dans *The Legend of Zelda: Echoes of Wisdom* ! Grâce au **sceptre de Tri**, elle peut mémoriser presque tous les objets et monstres rencontrés pour en créer des répliques appelées **échos**.
+Pour la première fois dans la série principale, c'est **la princesse Zelda** qui part sauver Link et le royaume d'Hyrule dans _The Legend of Zelda: Echoes of Wisdom_ ! Grâce au **sceptre de Tri**, elle peut mémoriser presque tous les objets et monstres rencontrés pour en créer des répliques appelées **échos**.
 
 Voici les **6 échos incontournables** qui transforment complètement la façon d'explorer le jeu.
 
@@ -20,9 +20,9 @@ Voici les **6 échos incontournables** qui transforment complètement la façon 
 
 C'est l'un des tout premiers objets que l'on apprend à copier, et pourtant il reste utile jusqu'à la fin de l'aventure :
 
-* **Construire des ponts :** Empilez trois ou quatre lits à l'horizontale pour franchir n'importe quel gouffre.
-* **Escalader les falaises :** Créez un escalier de lits en quinconce pour atteindre les hauteurs sans effort.
-* **Se soigner gratuitement :** Allongez-vous dessus quelques secondes en plein donjon pour récupérer vos cœurs !
+- **Construire des ponts :** Empilez trois ou quatre lits à l'horizontale pour franchir n'importe quel gouffre.
+- **Escalader les falaises :** Créez un escalier de lits en quinconce pour atteindre les hauteurs sans effort.
+- **Se soigner gratuitement :** Allongez-vous dessus quelques secondes en plein donjon pour récupérer vos cœurs !
 
 ### 2. Le bloc d'eau (nager dans les airs)
 

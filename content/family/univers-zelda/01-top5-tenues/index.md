@@ -12,7 +12,7 @@ aliases:
   - /family/univers-zelda/01-top5-tenues/
 ---
 
-Voici ma liste, sous forme de top, des 5 meilleures tenues de *Zelda: Tears of the Kingdom* :
+Voici ma liste, sous forme de top, des 5 meilleures tenues de _Zelda: Tears of the Kingdom_ :
 
 ## 1. La tenue du roi démon
 

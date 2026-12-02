@@ -12,7 +12,7 @@ aliases:
   - /family/univers-zelda/02-top5-armes/
 ---
 
-Voici ma liste, sous forme de top, des 5 meilleures armes de *Zelda: Tears of the Kingdom* :
+Voici ma liste, sous forme de top, des 5 meilleures armes de _Zelda: Tears of the Kingdom_ :
 
 ## 1. La Lame du Héros (Épée de Légende)
 

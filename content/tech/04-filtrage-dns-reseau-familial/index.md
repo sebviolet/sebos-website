@@ -37,6 +37,6 @@ Idéal pour protéger également les téléphones en 4G/5G hors de la maison via
 
 ## Bonnes pratiques pour éviter les blocages frustrants
 
-1. **Commencer avec des listes modérées** (comme *OISD* ou *HaGeZi Normal*) afin de ne pas casser les sites scolaires (Pronote, ENT) ou les services de streaming.
+1. **Commencer avec des listes modérées** (comme _OISD_ ou _HaGeZi Normal_) afin de ne pas casser les sites scolaires (Pronote, ENT) ou les services de streaming.
 2. **Surveiller les journaux les premiers jours** pour ajouter en liste blanche les rares domaines légitimes bloqués par erreur.
 3. **Expliquer la démarche aux enfants** : le filtrage réseau protège la vie privée et accélère la navigation, mais ne remplace jamais le dialogue sur les usages numériques.

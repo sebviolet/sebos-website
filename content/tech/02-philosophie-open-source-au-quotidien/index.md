@@ -18,8 +18,8 @@ Choisir des outils open source ne relève pas uniquement d'une conviction philos
 
 Le premier avantage concret d'une approche open source réside dans la portabilité des données. Écrire des articles en **Markdown** pur, versionnés dans un dépôt **Git** et compilés par un générateur statique comme **Hugo**, garantit que le contenu reste lisible et exploitable dans dix ou vingt ans.
 
-* **Zéro verrouillage propriétaire (Vendor Lock-in) :** Pas de base de données opaque ni d'export complexe. Tout est fichier texte et dossier structuré.
-* **Historique complet :** Chaque modification est tracée, réversible et déployable en quelques secondes.
+- **Zéro verrouillage propriétaire (Vendor Lock-in) :** Pas de base de données opaque ni d'export complexe. Tout est fichier texte et dossier structuré.
+- **Historique complet :** Chaque modification est tracée, réversible et déployable en quelques secondes.
 
 ## 2. Comprendre et auditer ce que l'on utilise
 
@@ -33,11 +33,11 @@ Lorsqu'un composant pose problème ou qu'un comportement semble flou, l'accès a
 
 L'écosystème open source encourage une architecture où chaque outil fait une chose et la fait bien :
 
-| Besoin | Approche Open Source | Bénéfice principal |
-| :--- | :--- | :--- |
-| **Génération web** | Hugo (Go) | Compilation en quelques millisecondes, zéro runtime serveur |
-| **Versionnement** | Git | Sauvegarde distribuée et déploiement automatisé |
-| **Traitement d'images** | Pipelines natifs (WebP / AVIF) | Performance web optimale sans service tiers payant |
+| Besoin                  | Approche Open Source           | Bénéfice principal                                          |
+| :---------------------- | :----------------------------- | :---------------------------------------------------------- |
+| **Génération web**      | Hugo (Go)                      | Compilation en quelques millisecondes, zéro runtime serveur |
+| **Versionnement**       | Git                            | Sauvegarde distribuée et déploiement automatisé             |
+| **Traitement d'images** | Pipelines natifs (WebP / AVIF) | Performance web optimale sans service tiers payant          |
 
 ## 4. Transmettre cette culture aux plus jeunes
 
