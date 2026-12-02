@@ -16,7 +16,7 @@ Blog familial et technique propulsé par **Hugo** et déployé sur **Cloudflare 
 │   ├── family/             # Espace Famille & Passions des enfants (Page Bundles)
 │   └── tech/               # Blog Technique & Home-Lab des parents (Page Bundles)
 ├── layouts/                # Templates HTML sur mesure et render-hooks
-└── static/                 # Fichiers statiques (favicon.png)
+└── static/                 # Fichiers statiques (favicons)
 ```
 
 ## Développement local
