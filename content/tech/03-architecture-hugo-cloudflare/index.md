@@ -29,7 +29,7 @@ Plutôt que d'importer un thème complexe de plusieurs milliers de lignes, le si
 
 Chaque article est structuré sous forme de **Hugo Page Bundle** : un dossier dédié contenant le fichier `index.md` et ses ressources locales (`cover.webp`, captures d'écran).
 
-Un *Markdown Render Hook* (`layouts/_default/_markup/render-image.html`) intercepte chaque image et appelle le partial `responsive-image.html` pour générer automatiquement plusieurs résolutions WebP (`480w` et `800w`) avec `loading="lazy"`.
+Un *Markdown Render Hook* (`layouts/_default/_markup/render-image.html`) intercepte chaque image et appelle le partial `responsive-image.html` pour générer automatiquement plusieurs résolutions WebP (`480w` et `800w`) avec `fetchpriority="high"`.
 
 ## 3. Déploiement continu sur Cloudflare Workers
 

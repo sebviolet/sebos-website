@@ -3,7 +3,7 @@
 {{- $page := .page -}}
 
 {{- if or (hasPrefix $src "http://") (hasPrefix $src "https://") -}}
-  <img src="{{ $src }}" alt="{{ $alt }}" loading="lazy" decoding="async">
+  <img src="{{ $src }}" alt="{{ $alt }}" fetchpriority="high" decoding="async">
 {{- else -}}
   {{- /* Check Page Bundle first, then global assets/ directory */ -}}
   {{- $img := $page.Resources.GetMatch $src -}}
@@ -14,9 +14,9 @@
   {{- if $img -}}
     {{- /* Keep your existing resize/webp logic here using $img */ -}}
     {{- $resized := $img.Resize "800x webp" -}}
-    <img src="{{ $resized.RelPermalink }}" alt="{{ $alt }}" width="{{ $resized.Width }}" height="{{ $resized.Height }}" loading="lazy">
+    <img src="{{ $resized.RelPermalink }}" alt="{{ $alt }}" width="{{ $resized.Width }}" height="{{ $resized.Height }}" fetchpriority="high">
   {{- else -}}
     {{- /* Fallback if image isn't found in resources */ -}}
-    <img src="{{ $src | relURL }}" alt="{{ $alt }}" loading="lazy">
+    <img src="{{ $src | relURL }}" alt="{{ $alt }}" fetchpriority="high">
   {{- end -}}
 {{- end -}}
